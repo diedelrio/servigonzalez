@@ -8,9 +8,10 @@ Web institucional/comercial estática (HTML + Tailwind 4). El código fuente est
 npm install
 npm run build        # genera dist/
 npm run watch        # genera dist/ y recompila el CSS al cambiar
+npm start            # sirve dist/ en http://localhost:4173 (PORT para cambiar el puerto)
 ```
 
-Abre `dist/index.html` en el navegador (o sírvelo con `npx serve dist`). No edites `dist/`: se regenera en cada build.
+Tras `npm run build`, `npm start` sirve el sitio en http://localhost:4173. No edites `dist/`: se regenera en cada build.
 
 | Qué | Dónde |
 |---|---|

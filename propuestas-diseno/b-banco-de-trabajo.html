@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><title>Propuesta B</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--k:#141414;--p:#EDEAE3;--acc:#C2410C;--accl:#F0763C;--line:#CFCAC0;--mut:#5B574F}
+*{box-sizing:border-box;margin:0}ul{padding:0}
+body{width:1440px;background:var(--p);color:var(--k);font:400 16.5px/1.6 Inter,sans-serif}
+.dark{background:var(--k);color:var(--p)}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 80px;border-bottom:1px solid #333}
+.logo{font:800 28px 'Barlow Condensed';letter-spacing:.06em;text-transform:uppercase}.logo i{color:var(--accl);font-style:normal}
+nav{display:flex;gap:30px;font:600 15px 'Barlow Condensed';letter-spacing:.1em;text-transform:uppercase;color:#C8C4BA}
+.btn{padding:11px 20px;font:700 15px 'Barlow Condensed';letter-spacing:.1em;text-transform:uppercase;border:1px solid #666;border-radius:2px}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:70px;padding:76px 80px 88px}
+h1{font:800 124px/.9 'Barlow Condensed';text-transform:uppercase;letter-spacing:-.005em}
+h1 em{font-style:normal;color:var(--accl)}
+.lead{margin-top:30px;max-width:520px;color:#BDB9AE;font-size:18px}
+.cta{display:flex;gap:12px;margin-top:34px}.cta .btn{padding:16px 28px;font-size:17px}
+.ticket{background:var(--p);color:var(--k);border-radius:4px;padding:0;align-self:end;font:400 14px 'IBM Plex Mono',monospace}
+.ticket header{padding:16px 22px;border-bottom:1.5px dashed var(--k);background:none;color:var(--k)}
+.ticket header b{font:800 22px 'Barlow Condensed';letter-spacing:.08em;text-transform:uppercase}
+.row{display:flex;justify-content:space-between;padding:12px 22px;border-bottom:1px solid var(--line)}
+.row span:first-child{color:var(--mut)}
+.st{background:var(--acc);color:#fff;padding:2px 10px;border-radius:2px;font-weight:500}
+.tl{display:flex;gap:6px;padding:18px 22px}.tl i{flex:1;height:6px;background:var(--line)}.tl i.on{background:var(--acc)}
+section{padding:88px 80px 0}
+h2{font:800 64px/.95 'Barlow Condensed';text-transform:uppercase;max-width:760px}
+.ot{margin-top:44px;border-top:2px solid var(--k)}
+.ot div{display:grid;grid-template-columns:120px 330px 1fr 150px;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.ot .c{font:500 14px 'IBM Plex Mono';color:var(--acc)}.ot h3{font:700 32px 'Barlow Condensed';text-transform:uppercase;letter-spacing:.02em}.ot p{color:var(--mut)}
+.ot .t{font:500 14px 'IBM Plex Mono';text-align:right}
+.split{display:grid;grid-template-columns:1fr 1fr;margin-top:88px}
+.half{padding:60px 80px}.half h3{font:800 54px/.95 'Barlow Condensed';text-transform:uppercase;margin-bottom:22px}
+.half li{list-style:none;padding:13px 0;border-top:1px solid #444;color:#CFCBC0}
+.half.l{background:var(--acc);color:#fff}.half.l li{border-color:#E58A60;color:#FFE9DE}
+.big{font:800 96px/.9 'Barlow Condensed';margin:18px 0 6px}
+.brands{display:flex;align-items:center;justify-content:space-between;padding:36px 80px;background:#fff;border-top:1px solid var(--line)}
+.brands p{font:700 16px 'Barlow Condensed';letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.brands img{height:42px}
+footer{display:flex;justify-content:space-between;padding:44px 80px;font-size:14.5px;color:#BDB9AE}
+footer b{color:var(--p);font:800 24px 'Barlow Condensed';letter-spacing:.06em;text-transform:uppercase}
+</style></head><body>
+<div class="dark">
+<header><div class="logo">Servi<i>/</i>González</div>
+<nav><span>Reparaciones</span><span>Garantías</span><span>Tienda</span><span>Marcas</span><span>Contacto</span></nav>
+<div style="display:flex;gap:10px"><span class="btn">Mi reparación</span><span class="btn p">Solicitar reparación</span></div></header>
+<div class="hero"><div>
+<h1>Reparamos.<br>Tramitamos.<br><em>Entregamos.</em></h1>
+<p class="lead">Taller oficial de garantía Black &amp; Decker y Bosch en Valencia. Reparaciones en garantía y fuera de ella, con presupuesto en 72 horas.</p>
+<div class="cta"><span class="btn p">Solicitar recogida</span><span class="btn">963 84 48 05</span></div></div>
+<div class="ticket"><header><b>Orden de trabajo</b><span style="float:right">OT-2026-0412</span></header>
+<div class="row"><span>Equipo</span><span>Taladro percutor XR 18V</span></div>
+<div class="row"><span>Marca</span><span>DeWalt</span></div>
+<div class="row"><span>Tipo</span><span>Fuera de garantía</span></div>
+<div class="row"><span>Estado</span><span class="st">Presupuesto enviado</span></div>
+<div class="tl"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+<div class="row" style="border:0"><span>Recibido · Diagnóstico · Presupuesto · Listo</span></div></div></div></div>
+
+<section><h2>Cuatro pasos desde que la traes hasta que la recoges</h2>
+<div class="ot">
+<div><span class="c">OT-01</span><h3>Recogida</h3><p>Pides la recogida online o por teléfono. Generamos tu orden de trabajo.</p><span class="t">Día 0</span></div>
+<div><span class="c">OT-02</span><h3>Diagnóstico</h3><p>Revisamos el equipo y comprobamos la garantía con el fabricante.</p><span class="t">1–2 días</span></div>
+<div><span class="c">OT-03</span><h3>Presupuesto</h3><p>Fuera de garantía, te lo enviamos antes de tocar nada. Tú decides.</p><span class="t">≤ 72 h</span></div>
+<div><span class="c">OT-04</span><h3>Entrega</h3><p>Avisamos cuando esté lista. Tienes 3 meses para recogerla.</p><span class="t">Seguimiento online</span></div></div></section>
+
+<div class="split">
+<div class="half l"><h3>En garantía</h3><p>Sin coste de reparación ni de transporte.</p><ul style="margin-top:18px"><li>Factura o ticket de compra</li><li>Sin manipulación de terceros</li><li>Condiciones del fabricante o importador</li></ul></div>
+<div class="half dark"><h3>Fuera de garantía</h3><div class="big" style="color:var(--accl)">-5%</div><p>si aceptas el presupuesto en 48 h.</p><ul style="margin-top:18px"><li>Presupuesto previo en 72 h</li><li>Recambios originales u homologados</li></ul></div></div>
+<div class="brands"><p>Casa de garantía oficial</p><img src="../img/logo-black-decker.png"><img src="../img/logo-bosch.png"><img src="../img/logo-dewalt.png"><img src="../img/logo-stanley.png"></div>
+<div class="dark"><footer><div><b>Servi-González</b><br>C/ de Sant Ignasi de Loiola, 23 · 46008 València</div><div style="text-align:right">Lun–Vie 8:00–14:00 y 16:00–19:00<br>963 84 48 05 · contacto@servicegonzalez.es</div></footer></div>
+</body></html>
